@@ -4,7 +4,7 @@ This Status update page shows the daily completion of the tasks given below
 
 | Day | Phase | Task Description | Status |
 |-----|--------|------------------|--------|
-| Day 1 | Initial Reading | Structure Familiarisation: Read the opening sections of the book to understand the narrative flow, themes, and timeline of Larry Brilliant’s life. | |
+| Day 1 | Initial Reading | Structure Familiarisation: Read the opening sections of the book to understand the narrative flow, themes, and timeline of Larry Brilliant’s life. | Complete |
 | Day 2 | Detailed Reading | Life & Events Mapping: Continue reading while identifying major turning points, achievements, and influential moments in the author’s journey. | |
 | Day 3 | Note-Taking | Section Division: Divide the book into thematic and chronological sections; record important quotes, ideas, and events. | |
 | Day 4 | Technical Analysis | Perspective Study: Analyse Larry Brilliant’s transformation in worldview, motivations, and decision-making throughout the book. | |
