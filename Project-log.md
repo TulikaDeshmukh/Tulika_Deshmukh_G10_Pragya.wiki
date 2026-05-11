@@ -1,14 +1,15 @@
 # Project Log
 
-## 10/05/2026
-- **10:05** — Logging in and starting with second pass of the book.
+## 11/05/2026
+- **10:05** — Logging in and starting with the second pass of the book (*Sometimes Brilliant* by Larry Brilliant)  
+- **11:05** — Helped Aarav Chhaparwal create his GitHub account, repository, and wiki pages  
+- **12:30** — Created Mendeley account  
+- **4:00 PM** — Logging off  
 
-## 8/05/2026
-- **16:10** — Summarizing work done through the day and logging off  
-- **16:00 (approx.)** — Meeting over with sir and other interns  
-- **15:00** — Completion of looking at videos on how to create polished, informative research paper and essay  
-- **14:00** — Lunch break gets over  
-- **13:00** — Lunch break starts  
-- **11:30** — Taking sources off the internet and reading summaries made by other people  
+## 08/05/2026
+- **10:15** — Creation of project log  
 - **10:30** — Starting the first pass of the book (*Sometimes Brilliant* by Larry Brilliant)  
-- **10:15** — Creation of project log
+- **11:30** — Taking sources off the internet and reading summaries made by other people  
+- **3:00 PM** — Completion of looking at videos on how to create polished, informative research paper and essay  
+- **4:00 PM (approx.)** — Meeting over with sir and other interns  
+- **4:10 PM** — Summarizing work done throughout the day and logging off  
