@@ -4,7 +4,9 @@
 - **10:05** — Logging in and starting with the second pass of the book (*Sometimes Brilliant* by Larry Brilliant)  
 - **11:05** — Helped Aarav Chhaparwal create his GitHub account, repository, and wiki pages  
 - **12:30** — Created Mendeley account  
-- **4:00 PM** — Logging off  
+- **12:45** — Finished second pass of the book
+- **4:00 PM** — Summarized day's work and logged off  
+
 
 ## 08/05/2026
 - **10:15** — Creation of project log  
