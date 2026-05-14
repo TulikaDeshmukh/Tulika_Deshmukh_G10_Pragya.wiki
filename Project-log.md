@@ -2,6 +2,9 @@
 
 ## 14/05/2026
 - **10:10am** — Logging in and starting
+- **1:15pm** — Selected the theme for Canva PPT and made introduction slides  
+- **4:00pm** — Logging off  
+
 
 ## 13/05/2026
 - **10:15am** — Logging in and starting to annotate the book  
