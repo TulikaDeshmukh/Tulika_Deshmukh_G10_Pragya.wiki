@@ -1,10 +1,28 @@
-# Project Log
+# Project Log 
+
+## 18/05/2026
+- **10:00am** — Logging in and starting research on Pandurang Vaman Kane
+
+## 17/05/2026
+- **10:00am** — Logging in and starting research part 2 on Dhondo Keshav Karve  
+- **11:40am** — Start noting down important events that go with people’s character  
+- **1:20pm** — Drafting outline for both character sketches  
+- **3:30pm** — Logging out  
+
+## 16/05/2026
+- **10:00am** — Log in and start the conclusion and editing of essay  
+- **1:00pm** — Finish and furnish the Canva PPT  
+- **2:30pm** — Logging out  
+
+## 15/05/2026
+- **10:00am** — Logging in and starting middle para of research paper  
+- **11:45am** — Start the Canva PPT  
+- **3:45pm** — Logging off  
 
 ## 14/05/2026
-- **10:10am** — Logging in and starting
+- **10:10am** — Logging in and starting with introductory paragraphs of research paper  
 - **1:15pm** — Selected the theme for Canva PPT and made introduction slides  
 - **4:00pm** — Logging off  
-
 
 ## 13/05/2026
 - **10:15am** — Logging in and starting to annotate the book  
