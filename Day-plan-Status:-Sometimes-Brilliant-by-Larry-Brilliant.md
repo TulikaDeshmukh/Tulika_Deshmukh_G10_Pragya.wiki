@@ -10,5 +10,5 @@
 | **Day 6** | Drafting II and outline of ppt | Thematic Exploration: Draft sections focusing on personal takeaways, transformation in perspective, and social impact (approx. 700 words). Finish the outline of ppt and draft it. | Complete |
 | **Day 7** | Drafting III & Publication of canva ppt | Final: Write the conclusion, reflection, and final analysis; refine transitions and arguments. Publish all materials onto GitHub. Finish up the final draft of ppt for presentation  | Complete |
 | **Day 8** | Research on Dhondo Keshav Karve | Character Sketch Draft: Research accomplishments, life journey, and other information. Draft outline and concise sketch for readability. | Complete |
-| **Day 9** | Research on Pandurang Vaman Kane | Character Sketch Draft: Research accomplishments, life journey, and other information. Draft outline and concise sketch for readability. | Not Started |
-| **Day 10** | Final Review & Publication | Review both drafts, make final changes, and publish materials onto GitHub. | Not Started |
+| **Day 9** | Research on Pandurang Vaman Kane | Character Sketch Draft: Research accomplishments, life journey, and other information. Draft outline and concise sketch for readability. | Complete |
+| **Day 10** | Final Review & Publication | Review both drafts, make final changes, and publish materials onto GitHub. | Complete |
